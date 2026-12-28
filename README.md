@@ -48,5 +48,6 @@ Full-stack development and AI integrations on web platforms using TypeScript, Re
 
 ## 📫 Contact / Contacto
 
+- LinkedIn: [linkedin.com/in/juan-manuel-machado-maturana-a48542422](https://www.linkedin.com/in/juan-manuel-machado-maturana-a48542422/)
 - Email / Correo: [juanmanuelmachadomaturana1@gmail.com](mailto:juanmanuelmachadomaturana1@gmail.com)
 - Location / Ubicación: Medellín, Colombia
